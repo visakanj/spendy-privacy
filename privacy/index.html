@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spendy Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --text: #1a1a1a; --muted: #5f6b66; --rule: #e3e7e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --text: #f2f4f3; --muted: #8c938f; --rule: #1f2a24; } }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  .muted { color: var(--muted); }
+  a { color: inherit; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Spendy Privacy Policy</h1>
+<p class="muted">Effective November 28, 2026 · Last updated November 28, 2026</p>
+
+<p>Spendy is a private budgeting app for one household. It is not sold or offered to the public:
+it is shared only with invited household members through Apple's TestFlight. This policy explains
+what Spendy collects, why, where it is kept, and how to have it deleted. It is written in plain
+language on purpose.</p>
+
+<h2>Who runs Spendy</h2>
+<p>Spendy is built and run by one person (the "admin"), who is also one of its users. There are no
+employees, no advertisers, and no investors. Questions or requests go to the contact address at the
+bottom of this page.</p>
+
+<h2>What we collect</h2>
+<ul>
+  <li><strong>Your Apple sign-in.</strong> When you use Sign in with Apple, Spendy receives a unique
+      account ID from Apple and, if you choose to share it, your email address (which may be an Apple
+      private relay address). Spendy does not receive your Apple password.</li>
+  <li><strong>Household details.</strong> Your display name, which household you belong to, the
+      household's time zone and start date, and invite codes used to join.</li>
+  <li><strong>Budgets you set.</strong> Your categories, their amounts and display cadence, and any
+      money you move between your categories.</li>
+  <li><strong>Bank account and transaction data, if you link a card.</strong> Through Plaid, Spendy
+      receives the account name, account type, and the last four digits of the account number (never
+      the full number), and each transaction's amount, date, merchant name, Plaid's category, and
+      whether it is pending. Spendy never sees or stores your bank username or password.</li>
+  <li><strong>What you do with transactions.</strong> Which category you put a charge in, charges you
+      mark as "Not mine", and any charges you add by hand (amount, merchant, note).</li>
+  <li><strong>Basic technical data.</strong> The server keeps standard short-lived logs (for example,
+      request times and errors) that are needed to run and fix the service.</li>
+</ul>
+<p>Spendy does not collect your location, contacts, photos, or advertising identifiers, and does not
+use tracking for advertising.</p>
+
+<h2>How we use it</h2>
+<p>Only to run the app for you: to show how much you can spend today, this week and this month, to
+sort charges into categories, to share the household's uncategorized charges with the other member,
+and to fix problems. Your data is never sold, rented, or used for advertising, and it is not used to
+make credit or lending decisions.</p>
+
+<h2>Who can see your data</h2>
+<ul>
+  <li><strong>You</strong> see your own budgets, categories and the charges you have categorized.</li>
+  <li><strong>The other household member</strong> sees the household's uncategorized charges, the shared
+      Catch-all category, and the shared streak. They cannot see your personal categories, allowances,
+      or the charges you put in them. This is enforced in the database itself (row-level security), not
+      only in the app.</li>
+  <li><strong>The admin</strong> can technically access the database to run and fix the service, and
+      does so only for that purpose or when you ask.</li>
+</ul>
+
+<h2>Service providers</h2>
+<p>Spendy does not share your data with anyone else. It uses these providers to operate, and each one
+handles data only to provide its service:</p>
+<ul>
+  <li><strong>Plaid</strong> connects your bank and sends Spendy your account and transaction data.
+      When you link an account, you do so in Plaid's own screen, and Plaid's handling of your data is
+      described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy
+      Policy</a>.</li>
+  <li><strong>Supabase</strong> hosts Spendy's database, sign-in and server functions.</li>
+  <li><strong>Apple</strong> provides Sign in with Apple, TestFlight distribution and, where enabled,
+      push notifications.</li>
+</ul>
+<p>We may disclose data if the law requires it. If that ever happens we will tell you unless we are
+legally prevented from doing so.</p>
+
+<h2>How it is protected</h2>
+<ul>
+  <li>All traffic between the app and the server is encrypted in transit (HTTPS/TLS).</li>
+  <li>The database is encrypted at rest by our hosting provider.</li>
+  <li>Bank access tokens and service keys are kept only on the server. They are never sent to or stored
+      on your phone, and the app cannot read them.</li>
+  <li>Every admin account behind Spendy (Apple, GitHub, Supabase, Plaid) uses multi-factor
+      authentication, and access is reviewed every quarter.</li>
+</ul>
+<p>No system is perfectly secure. If we learn of a breach that affects your data, we will tell you
+promptly.</p>
+
+<h2>How long we keep it, and deleting it</h2>
+<ul>
+  <li>Your data is kept while you are a member of the household and use Spendy.</li>
+  <li>You can ask at any time to have your data deleted. We will disconnect any bank link you made
+      (which also revokes Spendy's access at Plaid) and delete your account, budgets, categorizations and
+      transactions within 30 days, and confirm by email.</li>
+  <li>If Spendy is shut down, all bank links are disconnected and all data is deleted within 30 days.</li>
+  <li>Hosting backups roll off on the provider's schedule (typically within days) after deletion.</li>
+  <li>You can also remove Spendy's access to your bank at any time through Plaid
+      (<a href="https://my.plaid.com">my.plaid.com</a>) or your bank.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You can ask to see a copy of your data, to correct it, or to delete it, and you can stop using
+Spendy at any time. We will answer within 30 days. We do not treat you differently for making a
+request.</p>
+
+<h2>Children</h2>
+<p>Spendy is not meant for anyone under 18 and does not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update the date at the top and tell household members in the app
+or by email before the change takes effect.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:spendybudgetapp@gmail.com">spendybudgetapp@gmail.com</a> with any question or request about your data.</p>
+</main>
+</body>
+</html>
